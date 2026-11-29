@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-28T20:52:49Z",
+ "genere": "2026-11-29T13:15:57Z",
  "sources": [
   {
    "nom": "L'Usine Nouvelle",
@@ -169,8 +169,8 @@
    "nom": "Enerzine",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 7
+   "gardes": 7,
+   "ecartes": 3
   },
   {
    "nom": "Engineering with Rosie",
@@ -197,8 +197,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 45
+   "gardes": 6,
+   "ecartes": 44
   },
   {
    "nom": "Global Construction Review",
@@ -260,8 +260,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 10,
-   "ecartes": 14
+   "gardes": 9,
+   "ecartes": 15
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -450,7 +450,7 @@
    "genre": "youtube",
    "ok": true,
    "gardes": 8,
-   "ecartes": 4
+   "ecartes": 3
   },
   {
    "nom": "Ville, Rail & Transports",
