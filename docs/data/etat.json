@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-29T13:15:57Z",
+ "genere": "2026-11-29T22:38:55Z",
  "sources": [
   {
    "nom": "L'Usine Nouvelle",
@@ -36,8 +36,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 17,
-   "ecartes": 7
+   "gardes": 15,
+   "ecartes": 9
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -78,8 +78,8 @@
    "nom": "CEA",
    "genre": "youtube",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 11
+   "gardes": 5,
+   "ecartes": 10
   },
   {
    "nom": "CNRS",
@@ -113,8 +113,8 @@
    "nom": "CleanTechnica",
    "genre": "articles",
    "ok": true,
-   "gardes": 13,
-   "ecartes": 32
+   "gardes": 14,
+   "ecartes": 31
   },
   {
    "nom": "Connaissance des Énergies",
@@ -127,15 +127,15 @@
    "nom": "Construction Physics",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
+   "gardes": 4,
    "ecartes": 1
   },
   {
    "nom": "Designboom",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 5
+   "gardes": 6,
+   "ecartes": 4
   },
   {
    "nom": "Dezeen",
@@ -169,8 +169,8 @@
    "nom": "Enerzine",
    "genre": "articles",
    "ok": true,
-   "gardes": 7,
-   "ecartes": 3
+   "gardes": 6,
+   "ecartes": 4
   },
   {
    "nom": "Engineering with Rosie",
@@ -239,21 +239,21 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 8
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Just Have a Think",
    "genre": "youtube",
    "ok": true,
-   "gardes": 9,
+   "gardes": 10,
    "ecartes": 0
   },
   {
    "nom": "Kyle Hill",
    "genre": "youtube",
    "ok": true,
-   "gardes": 0,
+   "gardes": 1,
    "ecartes": 5
   },
   {
@@ -267,8 +267,8 @@
    "nom": "Le Journal du Grand Paris",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 6
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Le Monde Architecture",
@@ -288,8 +288,8 @@
    "nom": "Le Monde Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 8,
-   "ecartes": 12
+   "gardes": 7,
+   "ecartes": 13
   },
   {
    "nom": "Le Réveilleur",
@@ -344,7 +344,7 @@
    "nom": "Orano",
    "genre": "youtube",
    "ok": true,
-   "gardes": 7,
+   "gardes": 6,
    "ecartes": 0
   },
   {
@@ -435,8 +435,8 @@
    "nom": "ThinkGeoEnergy",
    "genre": "articles",
    "ok": true,
-   "gardes": 41,
-   "ecartes": 9
+   "gardes": 40,
+   "ecartes": 10
   },
   {
    "nom": "Transitions & Énergies",
@@ -470,8 +470,8 @@
    "nom": "franceinfo Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 18
+   "gardes": 3,
+   "ecartes": 17
   },
   {
    "nom": "pv magazine France",
