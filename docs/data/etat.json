@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-05T01:45:31Z",
+ "genere": "2026-12-05T13:14:59Z",
  "sources": [
   {
    "nom": "L'Usine Nouvelle",
@@ -99,8 +99,8 @@
    "nom": "Canary Media",
    "genre": "articles",
    "ok": true,
-   "gardes": 24,
-   "ecartes": 20
+   "gardes": 23,
+   "ecartes": 19
   },
   {
    "nom": "Carbon Brief",
@@ -127,7 +127,7 @@
    "nom": "Construction Physics",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
+   "gardes": 5,
    "ecartes": 1
   },
   {
@@ -141,8 +141,8 @@
    "nom": "Dezeen",
    "genre": "articles",
    "ok": true,
-   "gardes": 39,
-   "ecartes": 11
+   "gardes": 38,
+   "ecartes": 12
   },
   {
    "nom": "Dezeen (vidéo)",
@@ -170,7 +170,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 1,
-   "ecartes": 8
+   "ecartes": 9
   },
   {
    "nom": "Engineering with Rosie",
@@ -183,7 +183,7 @@
    "nom": "Everything Electric TECH",
    "genre": "youtube",
    "ok": true,
-   "gardes": 6,
+   "gardes": 5,
    "ecartes": 3
   },
   {
@@ -197,14 +197,14 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 46
+   "gardes": 2,
+   "ecartes": 48
   },
   {
    "nom": "Global Construction Review",
    "genre": "articles",
    "ok": true,
-   "gardes": 12,
+   "gardes": 9,
    "ecartes": 1
   },
   {
@@ -226,7 +226,7 @@
    "genre": "youtube",
    "ok": true,
    "gardes": 0,
-   "ecartes": 2
+   "ecartes": 3
   },
   {
    "nom": "ITER",
@@ -239,8 +239,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 6
+   "gardes": 2,
+   "ecartes": 8
   },
   {
    "nom": "Just Have a Think",
@@ -260,8 +260,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 12,
-   "ecartes": 12
+   "gardes": 11,
+   "ecartes": 13
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -309,8 +309,8 @@
    "nom": "NeozOne",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 15
+   "gardes": 7,
+   "ecartes": 13
   },
   {
    "nom": "Neutron Bytes",
@@ -379,7 +379,7 @@
    "nom": "Révolution Énergétique",
    "genre": "articles",
    "ok": true,
-   "gardes": 32,
+   "gardes": 33,
    "ecartes": 4
   },
   {
@@ -456,8 +456,8 @@
    "nom": "Ville, Rail & Transports",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 16
+   "gardes": 3,
+   "ecartes": 17
   },
   {
    "nom": "World Nuclear News",
