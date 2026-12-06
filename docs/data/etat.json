@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-05T22:41:36Z",
+ "genere": "2026-12-06T13:18:51Z",
  "sources": [
   {
    "nom": "L'Usine Nouvelle",
@@ -17,7 +17,7 @@
    "nom": "Les Cahiers Techniques du Bâtiment",
    "genre": "articles",
    "ok": false,
-   "erreur": "flux vide ou illisible"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "nom": "offshoreWIND.biz",
@@ -93,7 +93,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 0,
-   "ecartes": 10
+   "ecartes": 9
   },
   {
    "nom": "Canary Media",
@@ -197,8 +197,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 1,
-   "ecartes": 49
+   "gardes": 2,
+   "ecartes": 48
   },
   {
    "nom": "Global Construction Review",
@@ -239,8 +239,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 8
+   "gardes": 1,
+   "ecartes": 9
   },
   {
    "nom": "Just Have a Think",
@@ -260,8 +260,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 9,
-   "ecartes": 15
+   "gardes": 8,
+   "ecartes": 16
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -351,7 +351,7 @@
    "nom": "Practical Engineering",
    "genre": "youtube",
    "ok": true,
-   "gardes": 5,
+   "gardes": 4,
    "ecartes": 1
   },
   {
@@ -379,7 +379,7 @@
    "nom": "Révolution Énergétique",
    "genre": "articles",
    "ok": true,
-   "gardes": 31,
+   "gardes": 30,
    "ecartes": 4
   },
   {
@@ -449,7 +449,7 @@
    "nom": "Undecided with Matt Ferrell",
    "genre": "youtube",
    "ok": true,
-   "gardes": 8,
+   "gardes": 7,
    "ecartes": 4
   },
   {
