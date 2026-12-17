@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-17T18:21:57Z",
+ "genere": "2026-12-17T22:45:45Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -42,8 +42,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 17,
-   "ecartes": 7
+   "gardes": 16,
+   "ecartes": 8
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -99,7 +99,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 28,
-   "ecartes": 13
+   "ecartes": 14
   },
   {
    "nom": "Carbon Brief",
@@ -133,15 +133,15 @@
    "nom": "Designboom",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 5
+   "gardes": 6,
+   "ecartes": 4
   },
   {
    "nom": "Dezeen",
    "genre": "articles",
    "ok": true,
-   "gardes": 36,
-   "ecartes": 14
+   "gardes": 35,
+   "ecartes": 15
   },
   {
    "nom": "Dezeen (vidéo)",
@@ -259,15 +259,15 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 8,
-   "ecartes": 16
+   "gardes": 10,
+   "ecartes": 14
   },
   {
    "nom": "Le Journal du Grand Paris",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 8
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Le Monde Architecture",
@@ -315,7 +315,7 @@
    "nom": "Neutron Bytes",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
+   "gardes": 7,
    "ecartes": 0
   },
   {
