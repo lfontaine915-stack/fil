@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-18T18:04:27Z",
+ "genere": "2026-12-18T22:43:25Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -42,8 +42,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 16,
-   "ecartes": 8
+   "gardes": 15,
+   "ecartes": 9
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -238,8 +238,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 7
+   "gardes": 4,
+   "ecartes": 6
   },
   {
    "nom": "Just Have a Think",
@@ -259,8 +259,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 8,
-   "ecartes": 16
+   "gardes": 9,
+   "ecartes": 15
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -287,8 +287,8 @@
    "nom": "Le Monde Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 14,
-   "ecartes": 6
+   "gardes": 13,
+   "ecartes": 7
   },
   {
    "nom": "Le Réveilleur",
@@ -434,8 +434,8 @@
    "nom": "ThinkGeoEnergy",
    "genre": "articles",
    "ok": true,
-   "gardes": 43,
-   "ecartes": 7
+   "gardes": 44,
+   "ecartes": 6
   },
   {
    "nom": "Transitions & Énergies",
@@ -483,8 +483,8 @@
    "nom": "Énergies de la Mer",
    "genre": "articles",
    "ok": true,
-   "gardes": 7,
-   "ecartes": 3
+   "gardes": 8,
+   "ecartes": 2
   }
  ]
 }
