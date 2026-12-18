@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-17T22:45:45Z",
+ "genere": "2026-12-18T10:28:30Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -42,8 +42,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 16,
-   "ecartes": 8
+   "gardes": 15,
+   "ecartes": 9
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -98,8 +98,8 @@
    "nom": "Canary Media",
    "genre": "articles",
    "ok": true,
-   "gardes": 28,
-   "ecartes": 14
+   "gardes": 30,
+   "ecartes": 15
   },
   {
    "nom": "Carbon Brief",
@@ -112,14 +112,14 @@
    "nom": "CleanTechnica",
    "genre": "articles",
    "ok": true,
-   "gardes": 13,
-   "ecartes": 32
+   "gardes": 12,
+   "ecartes": 33
   },
   {
    "nom": "Connaissance des Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
+   "gardes": 4,
    "ecartes": 8
   },
   {
@@ -133,8 +133,8 @@
    "nom": "Designboom",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
-   "ecartes": 4
+   "gardes": 7,
+   "ecartes": 3
   },
   {
    "nom": "Dezeen",
@@ -161,15 +161,15 @@
    "nom": "Eiffage",
    "genre": "youtube",
    "ok": true,
-   "gardes": 12,
-   "ecartes": 3
+   "gardes": 11,
+   "ecartes": 4
   },
   {
    "nom": "Enerzine",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 5
+   "gardes": 2,
+   "ecartes": 8
   },
   {
    "nom": "Engineering with Rosie",
@@ -196,8 +196,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 46
+   "gardes": 5,
+   "ecartes": 45
   },
   {
    "nom": "Global Construction Review",
@@ -238,8 +238,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 6
+   "gardes": 2,
+   "ecartes": 8
   },
   {
    "nom": "Just Have a Think",
@@ -259,8 +259,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 10,
-   "ecartes": 14
+   "gardes": 8,
+   "ecartes": 16
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -308,8 +308,8 @@
    "nom": "NeozOne",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 18
+   "gardes": 3,
+   "ecartes": 17
   },
   {
    "nom": "Neutron Bytes",
@@ -455,14 +455,14 @@
    "nom": "Ville, Rail & Transports",
    "genre": "articles",
    "ok": true,
-   "gardes": 9,
-   "ecartes": 15
+   "gardes": 10,
+   "ecartes": 14
   },
   {
    "nom": "World Nuclear News",
    "genre": "articles",
    "ok": true,
-   "gardes": 46,
+   "gardes": 44,
    "ecartes": 5
   },
   {
@@ -476,15 +476,15 @@
    "nom": "pv magazine France",
    "genre": "articles",
    "ok": true,
-   "gardes": 7,
-   "ecartes": 3
+   "gardes": 9,
+   "ecartes": 1
   },
   {
    "nom": "Énergies de la Mer",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
-   "ecartes": 4
+   "gardes": 7,
+   "ecartes": 3
   }
  ]
 }
