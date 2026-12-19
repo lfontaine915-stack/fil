@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-19T15:26:58Z",
+ "genere": "2026-12-19T19:46:56Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -21,12 +21,6 @@
   },
   {
    "nom": "Les Cahiers Techniques du Bâtiment",
-   "genre": "articles",
-   "ok": false,
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "nom": "New Civil Engineer",
    "genre": "articles",
    "ok": false,
    "erreur": "HTTP Error 403: Forbidden"
@@ -118,8 +112,8 @@
    "nom": "CleanTechnica",
    "genre": "articles",
    "ok": true,
-   "gardes": 14,
-   "ecartes": 31
+   "gardes": 15,
+   "ecartes": 30
   },
   {
    "nom": "Connaissance des Énergies",
@@ -133,7 +127,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 6,
-   "ecartes": 1
+   "ecartes": 0
   },
   {
    "nom": "Designboom",
@@ -202,8 +196,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
-   "ecartes": 44
+   "gardes": 5,
+   "ecartes": 45
   },
   {
    "nom": "Global Construction Review",
@@ -279,7 +273,7 @@
    "nom": "Le Monde Architecture",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
+   "gardes": 4,
    "ecartes": 0
   },
   {
@@ -293,8 +287,8 @@
    "nom": "Le Monde Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 13,
-   "ecartes": 7
+   "gardes": 14,
+   "ecartes": 6
   },
   {
    "nom": "Le Réveilleur",
@@ -328,7 +322,7 @@
    "nom": "New Atlas Architecture",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
+   "gardes": 3,
    "ecartes": 0
   },
   {
@@ -336,6 +330,13 @@
    "genre": "articles",
    "ok": true,
    "gardes": 4,
+   "ecartes": 0
+  },
+  {
+   "nom": "New Civil Engineer",
+   "genre": "articles",
+   "ok": true,
+   "gardes": 10,
    "ecartes": 0
   },
   {
@@ -363,8 +364,8 @@
    "nom": "Real Engineering",
    "genre": "youtube",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 5
+   "gardes": 3,
+   "ecartes": 4
   },
   {
    "nom": "Révolution Énergétique",
@@ -412,7 +413,7 @@
    "nom": "Société des grands projets",
    "genre": "youtube",
    "ok": true,
-   "gardes": 12,
+   "gardes": 11,
    "ecartes": 0
   },
   {
