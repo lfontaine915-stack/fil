@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-19T19:46:56Z",
+ "genere": "2026-12-20T10:02:44Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -42,8 +42,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 15,
-   "ecartes": 9
+   "gardes": 16,
+   "ecartes": 8
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -168,8 +168,8 @@
    "nom": "Enerzine",
    "genre": "articles",
    "ok": true,
-   "gardes": 1,
-   "ecartes": 9
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Engineering with Rosie",
@@ -196,8 +196,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 45
+   "gardes": 6,
+   "ecartes": 44
   },
   {
    "nom": "Global Construction Review",
@@ -238,8 +238,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 8
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Just Have a Think",
@@ -259,8 +259,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 9,
-   "ecartes": 15
+   "gardes": 10,
+   "ecartes": 14
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -273,7 +273,7 @@
    "nom": "Le Monde Architecture",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
+   "gardes": 3,
    "ecartes": 0
   },
   {
