@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-22T19:53:33Z",
+ "genere": "2026-12-23T11:23:39Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -26,12 +26,6 @@
    "erreur": "HTTP Error 403: Forbidden"
   },
   {
-   "nom": "New Civil Engineer",
-   "genre": "articles",
-   "ok": false,
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
    "nom": "offshoreWIND.biz",
    "genre": "articles",
    "ok": false,
@@ -48,8 +42,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 17,
-   "ecartes": 7
+   "gardes": 19,
+   "ecartes": 5
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -104,8 +98,8 @@
    "nom": "Canary Media",
    "genre": "articles",
    "ok": true,
-   "gardes": 34,
-   "ecartes": 17
+   "gardes": 33,
+   "ecartes": 18
   },
   {
    "nom": "Carbon Brief",
@@ -126,7 +120,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 3,
-   "ecartes": 8
+   "ecartes": 7
   },
   {
    "nom": "Construction Physics",
@@ -146,8 +140,8 @@
    "nom": "Dezeen",
    "genre": "articles",
    "ok": true,
-   "gardes": 35,
-   "ecartes": 15
+   "gardes": 36,
+   "ecartes": 14
   },
   {
    "nom": "Dezeen (vidéo)",
@@ -174,8 +168,8 @@
    "nom": "Enerzine",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 8
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Engineering with Rosie",
@@ -202,8 +196,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 45
+   "gardes": 4,
+   "ecartes": 46
   },
   {
    "nom": "Global Construction Review",
@@ -244,8 +238,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 7
+   "gardes": 4,
+   "ecartes": 6
   },
   {
    "nom": "Just Have a Think",
@@ -265,8 +259,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 12,
-   "ecartes": 12
+   "gardes": 10,
+   "ecartes": 14
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -339,6 +333,13 @@
    "ecartes": 0
   },
   {
+   "nom": "New Civil Engineer",
+   "genre": "articles",
+   "ok": true,
+   "gardes": 9,
+   "ecartes": 1
+  },
+  {
    "nom": "Orano",
    "genre": "youtube",
    "ok": true,
@@ -356,8 +357,8 @@
    "nom": "RATP",
    "genre": "youtube",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 12
+   "gardes": 2,
+   "ecartes": 13
   },
   {
    "nom": "Real Engineering",
@@ -377,14 +378,14 @@
    "nom": "Révolution Énergétique",
    "genre": "articles",
    "ok": true,
-   "gardes": 23,
+   "gardes": 24,
    "ecartes": 0
   },
   {
    "nom": "SFEN",
    "genre": "articles",
    "ok": true,
-   "gardes": 1,
+   "gardes": 2,
    "ecartes": 0
   },
   {
@@ -440,8 +441,8 @@
    "nom": "Transitions & Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 7,
-   "ecartes": 3
+   "gardes": 6,
+   "ecartes": 4
   },
   {
    "nom": "Undecided with Matt Ferrell",
@@ -461,8 +462,8 @@
    "nom": "World Nuclear News",
    "genre": "articles",
    "ok": true,
-   "gardes": 43,
-   "ecartes": 8
+   "gardes": 45,
+   "ecartes": 9
   },
   {
    "nom": "franceinfo Sciences",
@@ -475,8 +476,8 @@
    "nom": "pv magazine France",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
-   "ecartes": 4
+   "gardes": 7,
+   "ecartes": 3
   },
   {
    "nom": "Énergies de la Mer",
