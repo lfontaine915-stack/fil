@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-23T19:33:30Z",
+ "genere": "2026-12-24T11:23:40Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -26,6 +26,12 @@
    "erreur": "HTTP Error 403: Forbidden"
   },
   {
+   "nom": "New Civil Engineer",
+   "genre": "articles",
+   "ok": false,
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
    "nom": "offshoreWIND.biz",
    "genre": "articles",
    "ok": false,
@@ -35,15 +41,15 @@
    "nom": "ANS Nuclear Newswire",
    "genre": "articles",
    "ok": true,
-   "gardes": 44,
-   "ecartes": 6
+   "gardes": 45,
+   "ecartes": 5
   },
   {
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 20,
-   "ecartes": 4
+   "gardes": 19,
+   "ecartes": 5
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -56,8 +62,8 @@
    "nom": "Batiweb",
    "genre": "articles",
    "ok": true,
-   "gardes": 8,
-   "ecartes": 12
+   "gardes": 9,
+   "ecartes": 11
   },
   {
    "nom": "Bouygues Construction",
@@ -92,14 +98,14 @@
    "genre": "articles",
    "ok": true,
    "gardes": 0,
-   "ecartes": 10
+   "ecartes": 9
   },
   {
    "nom": "Canary Media",
    "genre": "articles",
    "ok": true,
-   "gardes": 33,
-   "ecartes": 19
+   "gardes": 32,
+   "ecartes": 18
   },
   {
    "nom": "Carbon Brief",
@@ -112,15 +118,15 @@
    "nom": "CleanTechnica",
    "genre": "articles",
    "ok": true,
-   "gardes": 19,
-   "ecartes": 26
+   "gardes": 22,
+   "ecartes": 23
   },
   {
    "nom": "Connaissance des Énergies",
    "genre": "articles",
    "ok": true,
    "gardes": 3,
-   "ecartes": 8
+   "ecartes": 7
   },
   {
    "nom": "Construction Physics",
@@ -140,8 +146,8 @@
    "nom": "Dezeen",
    "genre": "articles",
    "ok": true,
-   "gardes": 36,
-   "ecartes": 14
+   "gardes": 35,
+   "ecartes": 15
   },
   {
    "nom": "Dezeen (vidéo)",
@@ -168,8 +174,8 @@
    "nom": "Enerzine",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 7
+   "gardes": 4,
+   "ecartes": 6
   },
   {
    "nom": "Engineering with Rosie",
@@ -196,8 +202,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 46
+   "gardes": 3,
+   "ecartes": 47
   },
   {
    "nom": "Global Construction Review",
@@ -238,8 +244,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 6
+   "gardes": 5,
+   "ecartes": 5
   },
   {
    "nom": "Just Have a Think",
@@ -259,8 +265,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 10,
-   "ecartes": 14
+   "gardes": 11,
+   "ecartes": 13
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -287,8 +293,8 @@
    "nom": "Le Monde Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 13,
-   "ecartes": 7
+   "gardes": 14,
+   "ecartes": 6
   },
   {
    "nom": "Le Réveilleur",
@@ -331,13 +337,6 @@
    "ok": true,
    "gardes": 4,
    "ecartes": 0
-  },
-  {
-   "nom": "New Civil Engineer",
-   "genre": "articles",
-   "ok": true,
-   "gardes": 9,
-   "ecartes": 1
   },
   {
    "nom": "Orano",
@@ -385,7 +384,7 @@
    "nom": "SFEN",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
+   "gardes": 1,
    "ecartes": 0
   },
   {
@@ -469,8 +468,8 @@
    "nom": "franceinfo Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 18
+   "gardes": 3,
+   "ecartes": 17
   },
   {
    "nom": "pv magazine France",
