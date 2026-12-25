@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-24T19:29:33Z",
+ "genere": "2026-12-25T11:27:48Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -26,6 +26,12 @@
    "erreur": "HTTP Error 403: Forbidden"
   },
   {
+   "nom": "New Civil Engineer",
+   "genre": "articles",
+   "ok": false,
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
    "nom": "offshoreWIND.biz",
    "genre": "articles",
    "ok": false,
@@ -42,8 +48,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 18,
-   "ecartes": 6
+   "gardes": 17,
+   "ecartes": 7
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -98,8 +104,8 @@
    "nom": "Canary Media",
    "genre": "articles",
    "ok": true,
-   "gardes": 32,
-   "ecartes": 17
+   "gardes": 30,
+   "ecartes": 16
   },
   {
    "nom": "Carbon Brief",
@@ -112,15 +118,15 @@
    "nom": "CleanTechnica",
    "genre": "articles",
    "ok": true,
-   "gardes": 20,
-   "ecartes": 25
+   "gardes": 19,
+   "ecartes": 26
   },
   {
    "nom": "Connaissance des Énergies",
    "genre": "articles",
    "ok": true,
    "gardes": 3,
-   "ecartes": 7
+   "ecartes": 6
   },
   {
    "nom": "Construction Physics",
@@ -196,8 +202,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 47
+   "gardes": 4,
+   "ecartes": 46
   },
   {
    "nom": "Global Construction Review",
@@ -238,8 +244,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 7
+   "gardes": 0,
+   "ecartes": 10
   },
   {
    "nom": "Just Have a Think",
@@ -281,7 +287,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 2,
-   "ecartes": 5
+   "ecartes": 6
   },
   {
    "nom": "Le Monde Énergies",
@@ -331,13 +337,6 @@
    "ok": true,
    "gardes": 3,
    "ecartes": 0
-  },
-  {
-   "nom": "New Civil Engineer",
-   "genre": "articles",
-   "ok": true,
-   "gardes": 8,
-   "ecartes": 2
   },
   {
    "nom": "Orano",
@@ -434,15 +433,15 @@
    "nom": "ThinkGeoEnergy",
    "genre": "articles",
    "ok": true,
-   "gardes": 43,
+   "gardes": 41,
    "ecartes": 6
   },
   {
    "nom": "Transitions & Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
-   "ecartes": 4
+   "gardes": 7,
+   "ecartes": 3
   },
   {
    "nom": "Undecided with Matt Ferrell",
