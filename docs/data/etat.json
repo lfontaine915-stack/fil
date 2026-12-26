@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25T19:16:49Z",
+ "genere": "2026-12-26T10:55:10Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -48,8 +48,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 18,
-   "ecartes": 6
+   "gardes": 19,
+   "ecartes": 5
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -62,8 +62,8 @@
    "nom": "Batiweb",
    "genre": "articles",
    "ok": true,
-   "gardes": 10,
-   "ecartes": 10
+   "gardes": 9,
+   "ecartes": 11
   },
   {
    "nom": "Bouygues Construction",
@@ -98,13 +98,13 @@
    "genre": "articles",
    "ok": true,
    "gardes": 0,
-   "ecartes": 9
+   "ecartes": 8
   },
   {
    "nom": "Canary Media",
    "genre": "articles",
    "ok": true,
-   "gardes": 30,
+   "gardes": 27,
    "ecartes": 15
   },
   {
@@ -126,7 +126,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 3,
-   "ecartes": 6
+   "ecartes": 5
   },
   {
    "nom": "Construction Physics",
@@ -195,7 +195,7 @@
    "nom": "Framatome",
    "genre": "youtube",
    "ok": true,
-   "gardes": 7,
+   "gardes": 6,
    "ecartes": 0
   },
   {
@@ -265,8 +265,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 10,
-   "ecartes": 14
+   "gardes": 6,
+   "ecartes": 18
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -286,15 +286,15 @@
    "nom": "Le Monde de l'Énergie",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
+   "gardes": 3,
    "ecartes": 5
   },
   {
    "nom": "Le Monde Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 14,
-   "ecartes": 6
+   "gardes": 13,
+   "ecartes": 7
   },
   {
    "nom": "Le Réveilleur",
@@ -377,7 +377,7 @@
    "nom": "Révolution Énergétique",
    "genre": "articles",
    "ok": true,
-   "gardes": 23,
+   "gardes": 22,
    "ecartes": 0
   },
   {
@@ -433,15 +433,15 @@
    "nom": "ThinkGeoEnergy",
    "genre": "articles",
    "ok": true,
-   "gardes": 39,
+   "gardes": 38,
    "ecartes": 5
   },
   {
    "nom": "Transitions & Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 7,
-   "ecartes": 3
+   "gardes": 6,
+   "ecartes": 4
   },
   {
    "nom": "Undecided with Matt Ferrell",
