@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-27T18:27:01Z",
+ "genere": "2026-12-27T22:50:36Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -26,6 +26,12 @@
    "erreur": "HTTP Error 403: Forbidden"
   },
   {
+   "nom": "New Civil Engineer",
+   "genre": "articles",
+   "ok": false,
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
    "nom": "offshoreWIND.biz",
    "genre": "articles",
    "ok": false,
@@ -42,8 +48,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 20,
-   "ecartes": 4
+   "gardes": 19,
+   "ecartes": 5
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -56,8 +62,8 @@
    "nom": "Batiweb",
    "genre": "articles",
    "ok": true,
-   "gardes": 9,
-   "ecartes": 11
+   "gardes": 8,
+   "ecartes": 12
   },
   {
    "nom": "Bouygues Construction",
@@ -77,8 +83,8 @@
    "nom": "CEA",
    "genre": "youtube",
    "ok": true,
-   "gardes": 6,
-   "ecartes": 9
+   "gardes": 7,
+   "ecartes": 8
   },
   {
    "nom": "CNRS",
@@ -238,8 +244,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 1,
-   "ecartes": 9
+   "gardes": 0,
+   "ecartes": 10
   },
   {
    "nom": "Just Have a Think",
@@ -322,7 +328,7 @@
    "nom": "New Atlas Architecture",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
+   "gardes": 4,
    "ecartes": 0
   },
   {
@@ -331,13 +337,6 @@
    "ok": true,
    "gardes": 2,
    "ecartes": 0
-  },
-  {
-   "nom": "New Civil Engineer",
-   "genre": "articles",
-   "ok": true,
-   "gardes": 8,
-   "ecartes": 2
   },
   {
    "nom": "Orano",
