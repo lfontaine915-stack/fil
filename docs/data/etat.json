@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-27T22:50:36Z",
+ "genere": "2026-12-28T12:57:51Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -26,12 +26,6 @@
    "erreur": "HTTP Error 403: Forbidden"
   },
   {
-   "nom": "New Civil Engineer",
-   "genre": "articles",
-   "ok": false,
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
    "nom": "offshoreWIND.biz",
    "genre": "articles",
    "ok": false,
@@ -48,8 +42,8 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 19,
-   "ecartes": 5
+   "gardes": 17,
+   "ecartes": 7
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -104,8 +98,8 @@
    "nom": "Canary Media",
    "genre": "articles",
    "ok": true,
-   "gardes": 27,
-   "ecartes": 14
+   "gardes": 28,
+   "ecartes": 15
   },
   {
    "nom": "Carbon Brief",
@@ -139,8 +133,8 @@
    "nom": "Designboom",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
-   "ecartes": 4
+   "gardes": 5,
+   "ecartes": 5
   },
   {
    "nom": "Dezeen",
@@ -174,8 +168,8 @@
    "nom": "Enerzine",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
-   "ecartes": 8
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Engineering with Rosie",
@@ -188,7 +182,7 @@
    "nom": "Everything Electric TECH",
    "genre": "youtube",
    "ok": true,
-   "gardes": 6,
+   "gardes": 7,
    "ecartes": 6
   },
   {
@@ -244,8 +238,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 0,
-   "ecartes": 10
+   "gardes": 2,
+   "ecartes": 8
   },
   {
    "nom": "Just Have a Think",
@@ -272,8 +266,8 @@
    "nom": "Le Journal du Grand Paris",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 7
+   "gardes": 2,
+   "ecartes": 8
   },
   {
    "nom": "Le Monde Architecture",
@@ -293,8 +287,8 @@
    "nom": "Le Monde Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 13,
-   "ecartes": 7
+   "gardes": 11,
+   "ecartes": 9
   },
   {
    "nom": "Le Réveilleur",
@@ -314,8 +308,8 @@
    "nom": "NeozOne",
    "genre": "articles",
    "ok": true,
-   "gardes": 9,
-   "ecartes": 11
+   "gardes": 10,
+   "ecartes": 10
   },
   {
    "nom": "Neutron Bytes",
@@ -328,15 +322,22 @@
    "nom": "New Atlas Architecture",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
+   "gardes": 5,
    "ecartes": 0
   },
   {
    "nom": "New Atlas Énergie",
    "genre": "articles",
    "ok": true,
-   "gardes": 2,
+   "gardes": 3,
    "ecartes": 0
+  },
+  {
+   "nom": "New Civil Engineer",
+   "genre": "articles",
+   "ok": true,
+   "gardes": 8,
+   "ecartes": 2
   },
   {
    "nom": "Orano",
@@ -405,8 +406,8 @@
    "nom": "Sciences et Avenir",
    "genre": "articles",
    "ok": true,
-   "gardes": 0,
-   "ecartes": 50
+   "gardes": 1,
+   "ecartes": 49
   },
   {
    "nom": "Société des grands projets",
@@ -462,7 +463,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 33,
-   "ecartes": 8
+   "ecartes": 7
   },
   {
    "nom": "franceinfo Sciences",
