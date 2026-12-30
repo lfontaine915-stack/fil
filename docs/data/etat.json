@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-29T20:44:40Z",
+ "genere": "2026-12-30T11:47:01Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -42,14 +42,14 @@
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 17,
-   "ecartes": 7
+   "gardes": 16,
+   "ecartes": 8
   },
   {
    "nom": "ArchDaily (vidéo)",
    "genre": "youtube",
    "ok": true,
-   "gardes": 11,
+   "gardes": 10,
    "ecartes": 2
   },
   {
@@ -112,14 +112,14 @@
    "nom": "CleanTechnica",
    "genre": "articles",
    "ok": true,
-   "gardes": 18,
-   "ecartes": 27
+   "gardes": 17,
+   "ecartes": 28
   },
   {
    "nom": "Connaissance des Énergies",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
+   "gardes": 2,
    "ecartes": 5
   },
   {
@@ -133,8 +133,8 @@
    "nom": "Designboom",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 5
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Dezeen",
@@ -182,7 +182,7 @@
    "nom": "Everything Electric TECH",
    "genre": "youtube",
    "ok": true,
-   "gardes": 7,
+   "gardes": 8,
    "ecartes": 6
   },
   {
@@ -238,8 +238,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 7
+   "gardes": 2,
+   "ecartes": 8
   },
   {
    "nom": "Just Have a Think",
@@ -259,8 +259,8 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 20
+   "gardes": 5,
+   "ecartes": 19
   },
   {
    "nom": "Le Journal du Grand Paris",
@@ -308,8 +308,8 @@
    "nom": "NeozOne",
    "genre": "articles",
    "ok": true,
-   "gardes": 7,
-   "ecartes": 13
+   "gardes": 6,
+   "ecartes": 14
   },
   {
    "nom": "Neutron Bytes",
@@ -434,7 +434,7 @@
    "nom": "ThinkGeoEnergy",
    "genre": "articles",
    "ok": true,
-   "gardes": 34,
+   "gardes": 33,
    "ecartes": 3
   },
   {
@@ -462,7 +462,7 @@
    "nom": "World Nuclear News",
    "genre": "articles",
    "ok": true,
-   "gardes": 27,
+   "gardes": 29,
    "ecartes": 5
   },
   {
