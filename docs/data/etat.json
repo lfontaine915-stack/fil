@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-31T12:11:23Z",
+ "genere": "2026-12-31T20:29:50Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -14,10 +14,16 @@
    "erreur": "HTTP Error 403: Forbidden"
   },
   {
+   "nom": "Le Moniteur",
+   "genre": "articles",
+   "ok": false,
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
    "nom": "Les Cahiers Techniques du Bâtiment",
    "genre": "articles",
    "ok": false,
-   "erreur": "flux vide ou illisible"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "nom": "offshoreWIND.biz",
@@ -29,15 +35,15 @@
    "nom": "ANS Nuclear Newswire",
    "genre": "articles",
    "ok": true,
-   "gardes": 43,
+   "gardes": 40,
    "ecartes": 5
   },
   {
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 18,
-   "ecartes": 6
+   "gardes": 19,
+   "ecartes": 5
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -50,8 +56,8 @@
    "nom": "Batiweb",
    "genre": "articles",
    "ok": true,
-   "gardes": 9,
-   "ecartes": 11
+   "gardes": 12,
+   "ecartes": 8
   },
   {
    "nom": "Bouygues Construction",
@@ -92,7 +98,7 @@
    "nom": "Canary Media",
    "genre": "articles",
    "ok": true,
-   "gardes": 23,
+   "gardes": 22,
    "ecartes": 18
   },
   {
@@ -120,7 +126,7 @@
    "nom": "Construction Physics",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
+   "gardes": 6,
    "ecartes": 0
   },
   {
@@ -190,8 +196,8 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 5,
-   "ecartes": 45
+   "gardes": 6,
+   "ecartes": 44
   },
   {
    "nom": "Global Construction Review",
@@ -232,8 +238,8 @@
    "nom": "Interesting Engineering",
    "genre": "articles",
    "ok": true,
-   "gardes": 1,
-   "ecartes": 9
+   "gardes": 3,
+   "ecartes": 7
   },
   {
    "nom": "Just Have a Think",
@@ -274,8 +280,8 @@
    "nom": "Le Monde de l'Énergie",
    "genre": "articles",
    "ok": true,
-   "gardes": 3,
-   "ecartes": 7
+   "gardes": 4,
+   "ecartes": 6
   },
   {
    "nom": "Le Monde Énergies",
@@ -283,13 +289,6 @@
    "ok": true,
    "gardes": 11,
    "ecartes": 9
-  },
-  {
-   "nom": "Le Moniteur",
-   "genre": "articles",
-   "ok": true,
-   "gardes": 14,
-   "ecartes": 8
   },
   {
    "nom": "Le Réveilleur",
@@ -435,7 +434,7 @@
    "nom": "ThinkGeoEnergy",
    "genre": "articles",
    "ok": true,
-   "gardes": 28,
+   "gardes": 26,
    "ecartes": 3
   },
   {
@@ -449,7 +448,7 @@
    "nom": "Undecided with Matt Ferrell",
    "genre": "youtube",
    "ok": true,
-   "gardes": 5,
+   "gardes": 4,
    "ecartes": 5
   },
   {
@@ -463,7 +462,7 @@
    "nom": "World Nuclear News",
    "genre": "articles",
    "ok": true,
-   "gardes": 27,
+   "gardes": 22,
    "ecartes": 5
   },
   {
