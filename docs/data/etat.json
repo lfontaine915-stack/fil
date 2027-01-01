@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-01T12:40:49Z",
+ "genere": "2027-01-01T20:49:40Z",
  "sources": [
   {
    "nom": "Batiactu",
@@ -41,15 +41,15 @@
    "nom": "ANS Nuclear Newswire",
    "genre": "articles",
    "ok": true,
-   "gardes": 39,
+   "gardes": 36,
    "ecartes": 5
   },
   {
    "nom": "ArchDaily",
    "genre": "articles",
    "ok": true,
-   "gardes": 17,
-   "ecartes": 7
+   "gardes": 19,
+   "ecartes": 5
   },
   {
    "nom": "ArchDaily (vidéo)",
@@ -62,8 +62,8 @@
    "nom": "Batiweb",
    "genre": "articles",
    "ok": true,
-   "gardes": 11,
-   "ecartes": 9
+   "gardes": 9,
+   "ecartes": 11
   },
   {
    "nom": "Bouygues Construction",
@@ -105,7 +105,7 @@
    "genre": "articles",
    "ok": true,
    "gardes": 20,
-   "ecartes": 18
+   "ecartes": 17
   },
   {
    "nom": "Carbon Brief",
@@ -118,8 +118,8 @@
    "nom": "CleanTechnica",
    "genre": "articles",
    "ok": true,
-   "gardes": 15,
-   "ecartes": 30
+   "gardes": 14,
+   "ecartes": 31
   },
   {
    "nom": "Connaissance des Énergies",
@@ -132,7 +132,7 @@
    "nom": "Construction Physics",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
+   "gardes": 5,
    "ecartes": 0
   },
   {
@@ -146,8 +146,8 @@
    "nom": "Dezeen",
    "genre": "articles",
    "ok": true,
-   "gardes": 35,
-   "ecartes": 15
+   "gardes": 34,
+   "ecartes": 16
   },
   {
    "nom": "Dezeen (vidéo)",
@@ -202,14 +202,14 @@
    "nom": "Futura Sciences",
    "genre": "articles",
    "ok": true,
-   "gardes": 6,
-   "ecartes": 44
+   "gardes": 4,
+   "ecartes": 46
   },
   {
    "nom": "Global Construction Review",
    "genre": "articles",
    "ok": true,
-   "gardes": 7,
+   "gardes": 4,
    "ecartes": 1
   },
   {
@@ -265,15 +265,15 @@
    "nom": "L'EnerGeek",
    "genre": "articles",
    "ok": true,
-   "gardes": 11,
-   "ecartes": 13
+   "gardes": 9,
+   "ecartes": 15
   },
   {
    "nom": "Le Journal du Grand Paris",
    "genre": "articles",
    "ok": true,
-   "gardes": 4,
-   "ecartes": 6
+   "gardes": 5,
+   "ecartes": 5
   },
   {
    "nom": "Le Monde Architecture",
@@ -377,7 +377,7 @@
    "nom": "Révolution Énergétique",
    "genre": "articles",
    "ok": true,
-   "gardes": 25,
+   "gardes": 24,
    "ecartes": 0
   },
   {
@@ -433,7 +433,7 @@
    "nom": "ThinkGeoEnergy",
    "genre": "articles",
    "ok": true,
-   "gardes": 25,
+   "gardes": 24,
    "ecartes": 3
   },
   {
@@ -461,7 +461,7 @@
    "nom": "World Nuclear News",
    "genre": "articles",
    "ok": true,
-   "gardes": 18,
+   "gardes": 17,
    "ecartes": 4
   },
   {
